@@ -2,10 +2,10 @@
 # DMG (version, build, SHA-256) and pushed to the tap repository as Casks/kitestring.rb.
 #   brew install --cask lijunhua941-boop/kitestring/kitestring
 cask "kitestring" do
-  version "0.22.2,45"
-  sha256 "7c633b0467fa839ce4114374ee9428ea3fbde7d38fbe276acdc1319d1c6d0527"
+  version "0.36.2,64"
+  sha256 "71b240731155fc016048c40383253962d5bde3505e4e990c1a055ea1d415ac8e"
 
-  url "https://github.com/lijunhua941-boop/kitestring-site/releases/download/mac-0.22.2-45/Kitestring-0.22.2-45.dmg"
+  url "https://github.com/lijunhua941-boop/kitestring-site/releases/download/mac-0.36.2-64/Kitestring-0.36.2-64.dmg"
   name "Kitestring for Mac"
   desc "Run Claude Code and Codex on your Mac from your iPhone over Tailscale"
   homepage "https://lijunhua941-boop.github.io/kitestring-site/"
